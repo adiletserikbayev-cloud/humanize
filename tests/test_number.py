@@ -166,6 +166,9 @@ def test_apnumber(test_input: int | str, expected: str) -> None:
 @pytest.mark.parametrize(
     "test_input, expected",
     [
+        (0, "0"),
+        (0.0, "0"),
+        ("0", "0"),
         (1, "1"),
         (2.0, "2"),
         (4.0 / 3.0, "1 1/3"),
